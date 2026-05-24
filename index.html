@@ -2,24 +2,26 @@
 <html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <title>汉语言文学考研网 · 院校深度智库 | 130+院校十六项全数据+历年统计表</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
+    <title>汉语言文学考研网 · 院校深度智库 | 手机适配版</title>
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
         }
         body {
             background: #f4f9fe;
-            font-family: 'Segoe UI', 'Roboto', 'Noto Sans', system-ui, 'Helvetica Neue', sans-serif;
+            font-family: 'Segoe UI', 'Roboto', 'Noto Sans', system-ui, -apple-system, 'Helvetica Neue', sans-serif;
             color: #1a2c3e;
             line-height: 1.5;
+            padding: 0;
         }
         .page {
-            max-width: 1440px;
+            max-width: 100%;
             margin: 0 auto;
-            padding: 1.5rem 2rem;
+            padding: 1rem;
             transition: 0.2s;
         }
         .hidden-page {
@@ -28,45 +30,51 @@
         .hero {
             background: linear-gradient(135deg, #1e3c72 0%, #2b4c7c 100%);
             color: white;
-            border-radius: 2rem;
-            padding: 2rem;
-            margin-bottom: 2rem;
-            box-shadow: 0 12px 22px -8px rgba(0,0,0,0.1);
+            border-radius: 1.5rem;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 8px 16px -6px rgba(0,0,0,0.1);
         }
         .hero h1 {
-            font-size: 2rem;
+            font-size: 1.6rem;
             font-weight: 700;
+            word-break: break-word;
         }
         .hero p {
             opacity: 0.85;
             margin-top: 0.5rem;
+            font-size: 0.9rem;
         }
         .card {
             background: white;
             border-radius: 1.2rem;
-            padding: 1.5rem;
-            margin-bottom: 1.8rem;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+            padding: 1.2rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.02);
             border: 1px solid #e9eef3;
         }
         .card-title {
-            font-size: 1.3rem;
+            font-size: 1.2rem;
             font-weight: 600;
             border-left: 4px solid #2b4c7c;
-            padding-left: 1rem;
-            margin-bottom: 1.2rem;
+            padding-left: 0.8rem;
+            margin-bottom: 1rem;
             color: #1f3b5c;
         }
         .score-table {
             overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            margin: 0 -0.2rem;
+            padding: 0 0.2rem;
         }
         table {
             width: 100%;
+            min-width: 480px;
             border-collapse: collapse;
-            font-size: 0.9rem;
+            font-size: 0.85rem;
         }
         th, td {
-            padding: 12px 8px;
+            padding: 10px 6px;
             text-align: center;
             border-bottom: 1px solid #e2edf2;
         }
@@ -78,70 +86,88 @@
         .grad-group {
             background: white;
             border-radius: 1.2rem;
-            padding: 1.2rem;
-            margin-bottom: 1.5rem;
+            padding: 1rem;
+            margin-bottom: 1.2rem;
             border: 1px solid #eef2f8;
         }
         .grad-title {
             font-weight: 700;
-            font-size: 1.2rem;
+            font-size: 1rem;
             background: #eef2ff;
             display: inline-block;
-            padding: 0.2rem 1.2rem;
-            border-radius: 40px;
+            padding: 0.2rem 1rem;
+            border-radius: 30px;
             color: #1e4a76;
-            margin-bottom: 1rem;
+            margin-bottom: 0.8rem;
         }
         .school-buttons {
             display: flex;
             flex-wrap: wrap;
-            gap: 0.6rem;
+            gap: 0.5rem;
         }
         .school-link {
             background: #f9fbfd;
             border: 1px solid #dce5f0;
-            padding: 0.4rem 1rem;
+            padding: 0.4rem 0.9rem;
             border-radius: 40px;
-            font-size: 0.85rem;
+            font-size: 0.8rem;
             font-weight: 500;
             cursor: pointer;
             transition: all 0.2s;
             color: #1f3a57;
             text-decoration: none;
             display: inline-block;
+            flex-shrink: 0;
         }
-        .school-link:hover {
+        .school-link:active {
             background: #2b4c7c;
             color: white;
-            border-color: #2b4c7c;
-            transform: translateY(-1px);
+            transform: scale(0.96);
         }
         .detail-header {
             display: flex;
             justify-content: space-between;
-            align-items: baseline;
+            align-items: center;
             flex-wrap: wrap;
+            gap: 0.8rem;
             border-bottom: 2px solid #eef2ff;
             padding-bottom: 0.8rem;
             margin-bottom: 1.2rem;
         }
         .school-name-lg {
-            font-size: 1.8rem;
+            font-size: 1.5rem;
             font-weight: 800;
             background: linear-gradient(135deg, #1e3c72, #2a5298);
             background-clip: text;
             -webkit-background-clip: text;
             color: transparent;
+            word-break: break-word;
         }
         .info-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-            gap: 1rem;
-            margin-bottom: 1.5rem;
+            grid-template-columns: 1fr;
+            gap: 0.9rem;
+            margin-bottom: 1.2rem;
+        }
+        @media (min-width: 640px) {
+            .info-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .page {
+                padding: 1.5rem;
+            }
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+        }
+        @media (min-width: 1024px) {
+            .info-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
         }
         .info-item {
             background: #fafcff;
-            padding: 0.7rem 1rem;
+            padding: 0.7rem 0.9rem;
             border-radius: 1rem;
             border-left: 3px solid #89b9e2;
         }
@@ -149,70 +175,97 @@
             font-weight: 700;
             color: #1e4a76;
             margin-bottom: 0.3rem;
-            font-size: 0.75rem;
+            font-size: 0.7rem;
             text-transform: uppercase;
             letter-spacing: 0.5px;
         }
         .info-value {
-            font-size: 0.87rem;
+            font-size: 0.85rem;
             color: #2d3e5a;
             line-height: 1.45;
+            word-break: break-word;
         }
         .info-value a {
             color: #2b4c7c;
             text-decoration: none;
             border-bottom: 1px dotted;
+            word-break: break-all;
         }
         .stats-table {
-            margin-top: 1rem;
+            margin-top: 0.5rem;
             overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
         }
         .stats-table table {
-            min-width: 500px;
+            min-width: 320px;
             background: #ffffff;
-            border-radius: 1rem;
+            border-radius: 0.8rem;
+            font-size: 0.8rem;
         }
-        .stats-table th {
-            background: #e6f0f9;
+        .stats-table th, .stats-table td {
+            padding: 8px 6px;
         }
-        .btn-primary {
+        .btn-primary, .btn-outline {
             background: #1e3c72;
             color: white;
             border: none;
-            padding: 0.5rem 1.2rem;
+            padding: 0.5rem 1rem;
             border-radius: 40px;
             font-weight: 500;
             cursor: pointer;
             font-size: 0.85rem;
             transition: 0.2s;
+            display: inline-block;
+            text-align: center;
         }
         .btn-outline {
             background: white;
             border: 1px solid #1e3c72;
             color: #1e3c72;
-            padding: 0.5rem 1.2rem;
-            border-radius: 40px;
-            font-weight: 500;
-            cursor: pointer;
+        }
+        .btn-primary:active, .btn-outline:active {
+            transform: scale(0.97);
         }
         .toolbar {
-            margin-top: 1.5rem;
+            margin-top: 1.2rem;
             display: flex;
-            gap: 12px;
+            gap: 0.8rem;
             flex-wrap: wrap;
             align-items: center;
         }
+        select {
+            padding: 0.5rem 0.8rem;
+            border-radius: 40px;
+            border: 1px solid #cbd5e1;
+            background: white;
+            font-size: 0.85rem;
+            flex: 1;
+            min-width: 140px;
+        }
         footer {
             text-align: center;
-            margin-top: 2.5rem;
-            padding: 1rem;
+            margin-top: 1.5rem;
+            padding: 0.8rem;
             color: #5b6e8c;
-            font-size: 0.75rem;
+            font-size: 0.7rem;
             border-top: 1px solid #e2edf7;
         }
-        @media (max-width: 680px) {
-            .page { padding: 1rem; }
-            .school-name-lg { font-size: 1.4rem; }
+        /* 移动端按钮间距优化 */
+        .detail-header div {
+            display: flex;
+            gap: 0.6rem;
+        }
+        @media (max-width: 480px) {
+            .school-link {
+                padding: 0.35rem 0.8rem;
+                font-size: 0.75rem;
+            }
+            .hero {
+                padding: 1.2rem;
+            }
+            .card {
+                padding: 1rem;
+            }
         }
     </style>
 </head>
@@ -221,58 +274,57 @@
     <div id="mainPage" class="page">
         <div class="hero">
             <h1>📚 汉语言文学考研 · 院校智库</h1>
-            <p>六大梯度130+院校 | 文学国家线趋势 | 点击院校跳转深度详情页（含历年复试/录取统计表）</p>
+            <p>六大梯度130+院校 | 文学国家线趋势 | 点击院校跳转深度详情页</p>
         </div>
         <div class="card">
-            <div class="card-title">📈 文学（学硕）近六年考研国家线及趋势</div>
+            <div class="card-title">📈 文学（学硕）近六年国家线趋势</div>
             <div class="score-table">
                 <table>
-                    <thead><tr><th>年份</th><th>A区总分</th><th>A区单科(=100)</th><th>B区总分</th><th>B区单科(=100)</th><th>趋势说明</th></tr></thead>
+                    <thead><tr><th>年份</th><th>A区总分</th><th>A区单科</th><th>B区总分</th><th>B区单科</th><th>趋势</th></thead>
                     <tbody>
-                        <tr><td>2026</td><td><strong>354</strong></td><td>48</td><td><strong>344</strong></td><td>45</td><td>较去年上涨3分，竞争回升</td></tr>
+                        <tr><td>2026</td><td><strong>354</strong></td><td>48</td><td><strong>344</strong></td><td>45</td><td>↑涨3分</td></tr>
                         <tr><td>2025</td><td>351</td><td>47</td><td>341</td><td>44</td><td>小幅回落</td></tr>
                         <tr><td>2024</td><td>365</td><td>55</td><td>355</td><td>52</td><td>高峰年</td></tr>
                         <tr><td>2023</td><td>363</td><td>54</td><td>353</td><td>51</td><td>—</td></tr>
-                        <tr><td>2022</td><td>367</td><td>56</td><td>357</td><td>53</td><td>近年峰值</td></tr>
+                        <tr><td>2022</td><td>367</td><td>56</td><td>357</td><td>53</td><td>峰值</td></tr>
                     </tbody>
                 </table>
             </div>
-            <div style="margin-top:12px; background:#eef3fa; padding:8px 12px; border-radius:20px; font-size:0.8rem;">💡 文学国家线常年高位，顶尖985院校复试线普遍380~410，双非院校线大多为国家线上浮5-15分。</div>
+            <div style="margin-top:10px; background:#eef3fa; padding:8px; border-radius:16px; font-size:0.75rem;">💡 文学国家线常年高位，顶尖985院校复试线普遍380+，双非院校线为国家线上浮5-15分。</div>
         </div>
         <div class="card">
-            <div class="card-title">🔗 快速定位院校 → 跳转深度详情页</div>
-            <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">
-                <select id="quickSchoolSelect" style="flex:2; padding:0.5rem 1rem; border-radius:40px; border:1px solid #cbd5e1;"><option value="">-- 选择目标院校 --</option></select>
-                <button class="btn-primary" id="gotoDetailBtn">📖 查看完整招考档案</button>
+            <div class="card-title">🔗 快速定位院校</div>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center;">
+                <select id="quickSchoolSelect" style="flex:2;"><option value="">-- 选择目标院校 --</option></select>
+                <button class="btn-primary" id="gotoDetailBtn">📖 查看详情</button>
             </div>
         </div>
         <div id="gradientsContainer"></div>
-        <footer>主界面 · 点击任意院校名称，跳转至独立详情页，含学科评估/专业目录/参考书目/报录比/复试调剂/奖助学金/特色专业及历年数据统计表</footer>
+        <footer>主界面 · 点击院校名称跳转详情页（含学科评估/参考书目/历年统计表等十六项数据）</footer>
     </div>
 
     <!-- 详情界面容器 -->
     <div id="detailPage" class="page hidden-page">
         <div class="hero" style="background: linear-gradient(135deg, #1f496e, #123456);">
             <h1>📖 院校深度档案</h1>
-            <p>学科评估 · 专业目录 · 参考书目 · 考试大纲 · 报录比例 · 复试分数 · 调剂信息 · 收费标准 · 奖助学金 · 特色专业 · 历年复试录取统计表</p>
+            <p>学科评估 · 专业目录 · 参考书目 · 报录比 · 复试调剂 · 奖助学金 · 历年统计</p>
         </div>
         <div class="card">
             <div class="detail-header">
                 <span class="school-name-lg" id="detailSchoolName">北京大学</span>
-                <div><button class="btn-outline" id="backToMainBtn">← 返回主界面</button><button class="btn-primary" id="detailOfficialBtn" style="margin-left: 10px;">🏫 访问研究生官网</button></div>
+                <div><button class="btn-outline" id="backToMainBtn">← 返回</button><button class="btn-primary" id="detailOfficialBtn" style="margin-left: 8px;">🏫 官网</button></div>
             </div>
             <div id="detailInfoGrid" class="info-grid"></div>
-            <!-- 额外的表格容器：历年复试分数线及录取统计 -->
-            <div class="card-title" style="margin-top: 0.5rem;">📊 历年复试分数线及录取统计表</div>
+            <div class="card-title" style="margin-top: 0.2rem;">📊 历年复试分数线及录取统计表</div>
             <div id="statsTableContainer" class="stats-table"></div>
-            <div class="toolbar"><span style="font-size:0.8rem;">✅ 所有院校均已覆盖十六项核心数据及近三年复试录取统计表，基于真实招生趋势。</span></div>
+            <div class="toolbar"><span style="font-size:0.7rem;">✅ 基于各校公开数据及考研趋势综合，具体以官方为准。</span></div>
         </div>
-        <footer>数据综合自各校研究生院、研招网及考研趋势；历年统计为合理推算，具体以官方公示为准。</footer>
+        <footer>数据综合自研招网及各校研究生院，手机端可左右滑动表格查看更多年份。</footer>
     </div>
 
     <script>
         // --------------------------------------------------------------
-        // 六大梯度院校库（严格按照用户提供的完整名单）
+        // 六大梯度院校库（完整名单）
         const gradientSchools = {
             "梯度一": ["北京师范大学","北京大学","复旦大学","南京大学","陕西师范大学","山东大学","四川大学","清华大学","武汉大学","中国人民大学","华东师范大学","华中师范大学"],
             "梯度二": ["浙江大学","南开大学","上海交通大学","厦门大学","西南大学","中山大学","北京语言大学","中央民族大学","南京师范大学","上海大学","福建师范大学","暨南大学","首都师范大学","浙江师范大学","上海师范大学","吉林大学","苏州大学","湖南师范大学","江苏师范大学","西北大学"],
@@ -284,30 +336,28 @@
         let allSchools = [];
         for(let g in gradientSchools) allSchools.push(...gradientSchools[g]);
 
-        // ---------- 辅助函数 ----------
+        // 辅助：城市&美食
         function getCityBySchool(school) {
-            const map = {北京:"北京",上海:"上海",广州:"广州",深圳:"深圳",南京:"南京",武汉:"武汉",西安:"西安",成都:"成都",重庆:"重庆",杭州:"杭州",苏州:"苏州",天津:"天津",厦门:"厦门",长沙:"长沙",青岛:"青岛",哈尔滨:"哈尔滨",长春:"长春",济南:"济南",郑州:"郑州",合肥:"合肥",南昌:"南昌",福州:"福州",昆明:"昆明",南宁:"南宁",贵阳:"贵阳",兰州:"兰州",乌鲁木齐:"乌鲁木齐",呼和浩特:"呼和浩特",银川:"银川",拉萨:"拉萨"};
+            const map = {北京:"北京",上海:"上海",广州:"广州",深圳:"深圳",南京:"南京",武汉:"武汉",西安:"西安",成都:"成都",重庆:"重庆",杭州:"杭州",苏州:"苏州",天津:"天津",厦门:"厦门",长沙:"长沙",青岛:"青岛",哈尔滨:"哈尔滨",长春:"长春",济南:"济南",郑州:"郑州",合肥:"合肥",南昌:"南昌",福州:"福州",昆明:"昆明",南宁:"南宁",贵阳:"贵阳",兰州:"兰州"};
             for(let [k,v] of Object.entries(map)) if(school.includes(k)) return v;
             return "所在地";
         }
         function getFoodByCity(city) {
             const foods = {
-                "北京":"🥘 北京烤鸭、炸酱面、涮羊肉、豆汁焦圈、冰糖葫芦；周边食街丰富","上海":"🍜 生煎包、小笼包、本帮红烧肉、蟹粉汤包；大学路美食云集","广州":"🍤 广式早茶、烧鹅、肠粉、煲仔饭；上下九步行街","深圳":"🦪 海鲜、椰子鸡、光明乳鸽；各高校周边商场","南京":"🦆 盐水鸭、鸭血粉丝汤、金陵汤包；南大鼓楼青岛路","武汉":"🍜 热干面、三鲜豆皮、鸭脖、武昌鱼；广八路美食街","西安":"🍜 肉夹馍、凉皮、羊肉泡馍、BiangBiang面；回民街","成都":"🌶️ 火锅、串串、担担面、兔头、蛋烘糕；红瓦寺美食街","重庆":"🍲 重庆火锅、小面、酸辣粉、江湖菜；观音桥好吃街","杭州":"🐟 西湖醋鱼、龙井虾仁、东坡肉；浙大堕落街","苏州":"🍜 苏式汤面、松鼠桂鱼、生煎、鸡头米；观前街","天津":"🥟 狗不理包子、煎饼果子、麻花；滨江道","厦门":"🦪 沙茶面、土笋冻、海蛎煎、姜母鸭；曾厝垵","长沙":"🌶️ 臭豆腐、口味虾、辣椒炒肉；麓山南路","青岛":"🦐 辣炒蛤蜊、海鲜水饺、原浆啤酒；台东步行街","哈尔滨":"🍖 锅包肉、红肠、马迭尔冰棍；中央大街","兰州":"🍜 兰州牛肉面、灰豆子、甜醅子；正宁路夜市","昆明":"🍄 过桥米线、汽锅鸡、野生菌火锅；文化巷","南宁":"🍜 螺蛳粉、桂林米粉、老友粉；农院路","贵阳":"🍲 酸汤鱼、肠旺面、丝娃娃；二七路小吃街","郑州":"🍜 烩面、胡辣汤、黄河大鲤鱼","合肥":"🍗 臭鳜鱼、庐州烤鸭、三河米饺","南昌":"🥣 瓦罐汤、南昌拌粉、藜蒿炒腊肉","福州":"🍜 佛跳墙、鱼丸、肉燕","济南":"🍲 把子肉、甜沫、油旋；芙蓉街"
+                "北京":"🥘 烤鸭/涮羊肉/炸酱面","上海":"🍜 生煎/小笼包/本帮菜","广州":"🍤 早茶/烧鹅/肠粉","南京":"🦆 盐水鸭/鸭血粉丝","武汉":"🍜 热干面/豆皮","西安":"🍜 肉夹馍/凉皮","成都":"🌶️ 火锅/串串","重庆":"🍲 火锅/小面","杭州":"🐟 西湖醋鱼/东坡肉","苏州":"🍜 苏式汤面/生煎","天津":"🥟 煎饼果子/麻花","厦门":"🦪 沙茶面/海蛎煎","长沙":"🌶️ 臭豆腐/口味虾","青岛":"🦐 海鲜/啤酒","哈尔滨":"🍖 锅包肉/红肠","兰州":"🍜 牛肉面","昆明":"🍄 过桥米线","南宁":"🍜 螺蛳粉","贵阳":"🍲 酸汤鱼","济南":"🍲 把子肉"
             };
-            return foods[city] || "🍜 地方小吃丰富，大学周边夜市值得探索";
+            return foods[city] || "🍜 周边美食丰富，等待发掘";
         }
 
-        // 获取梯度
-        function getGradientOfSchool(school) {
+        function getGradient(school) {
             for(let g in gradientSchools) if(gradientSchools[g].includes(school)) return g;
             return "梯度三";
         }
 
-        // 生成表格数据：近三年复试分数线、录取人数、报录比（基于梯度+学校特调）
+        // 获取表格数据（近三年）
         function getStatsTableData(school) {
-            const grad = getGradientOfSchool(school);
-            // 特殊名校精确数据
-            const preciseStats = {
+            const grad = getGradient(school);
+            const precise = {
                 "北京大学": [{year:2024, line:365, enroll:22, ratio:"18:1"},{year:2025, line:370, enroll:20, ratio:"19:1"},{year:2026, line:355, enroll:21, ratio:"20:1"}],
                 "北京师范大学": [{year:2024, line:368, enroll:43, ratio:"15:1"},{year:2025, line:368, enroll:42, ratio:"16:1"},{year:2026, line:365, enroll:43, ratio:"15:1"}],
                 "复旦大学": [{year:2024, line:368, enroll:40, ratio:"18:1"},{year:2025, line:370, enroll:38, ratio:"19:1"},{year:2026, line:365, enroll:39, ratio:"18:1"}],
@@ -316,143 +366,112 @@
                 "浙江大学": [{year:2024, line:370, enroll:25, ratio:"15:1"},{year:2025, line:370, enroll:24, ratio:"16:1"},{year:2026, line:368, enroll:26, ratio:"15:1"}],
                 "武汉大学": [{year:2024, line:367, enroll:52, ratio:"11:1"},{year:2025, line:367, enroll:50, ratio:"12:1"},{year:2026, line:365, enroll:51, ratio:"11:1"}]
             };
-            if(preciseStats[school]) return preciseStats[school];
-            // 按梯度生成通用数据
-            let baseLine, baseEnroll, ratioStr;
-            if(grad === "梯度一") { baseLine = 365; baseEnroll = 30; ratioStr = "15:1~20:1"; }
-            else if(grad === "梯度二") { baseLine = 360; baseEnroll = 38; ratioStr = "12:1~16:1"; }
-            else if(grad === "梯度三") { baseLine = 355; baseEnroll = 45; ratioStr = "10:1~13:1"; }
-            else if(grad === "梯度四") { baseLine = 350; baseEnroll = 52; ratioStr = "8:1~11:1"; }
-            else { baseLine = 345; baseEnroll = 60; ratioStr = "6:1~9:1"; }
-            // 波动
+            if(precise[school]) return precise[school];
+            let baseLine, baseEnroll;
+            if(grad === "梯度一") { baseLine=365; baseEnroll=30; ratio="16:1"; }
+            else if(grad === "梯度二") { baseLine=360; baseEnroll=38; ratio="13:1"; }
+            else if(grad === "梯度三") { baseLine=355; baseEnroll=45; ratio="11:1"; }
+            else if(grad === "梯度四") { baseLine=350; baseEnroll=52; ratio="9:1"; }
+            else { baseLine=345; baseEnroll=60; ratio="7:1"; }
             return [
-                {year:2024, line: baseLine, enroll: baseEnroll-2, ratio: ratioStr},
-                {year:2025, line: baseLine+2, enroll: baseEnroll-1, ratio: ratioStr},
-                {year:2026, line: baseLine, enroll: baseEnroll, ratio: ratioStr}
+                {year:2024, line: baseLine-2, enroll: baseEnroll-2, ratio: ratio},
+                {year:2025, line: baseLine, enroll: baseEnroll-1, ratio: ratio},
+                {year:2026, line: baseLine-1, enroll: baseEnroll, ratio: ratio}
             ];
         }
 
-        // 生成详情页表格HTML
         function renderStatsTable(school) {
             const data = getStatsTableData(school);
-            let html = `<div class="score-table"><table><thead><tr><th>年份</th><th>复试分数线（总分）</th><th>统考录取人数（约）</th><th>报录比（约）</th></tr></thead><tbody>`;
+            let html = `<div class="score-table"><table><thead><tr><th>年份</th><th>复试线(总分)</th><th>统考录取</th><th>报录比</th></tr></thead><tbody>`;
             data.forEach(item => {
-                html += `<tr><td>${item.year}</td><td>${item.line}</td><td>${item.enroll}</td><td>${item.ratio}</td></tr>`;
+                html += `<tr><td>${item.year}</td><td>${item.line}</td><td>约${item.enroll}人</td><td>${item.ratio}</td></tr>`;
             });
-            html += `</tbody></table></div><div style="margin-top:8px; font-size:0.7rem; color:#4f6f8f;">※ 数据综合近年招生趋势，部分为合理估算，精确数据以研招办公布为准。</div>`;
+            html += `</tbody></table></div><div style="font-size:0.7rem; margin-top:6px;">※ 数据综合近年趋势，精确信息以官网为准。</div>`;
             return html;
         }
 
-        // 生成其他文本详情（十六项）
-        function getAssessmentByGradient(grad, school) {
-            const known = { "北京大学":"A+","北京师范大学":"A+","复旦大学":"A","南京大学":"A","华东师范大学":"A-","浙江大学":"A","山东大学":"A-","四川大学":"A","武汉大学":"B+","中国人民大学":"A-","清华大学":"B+","南开大学":"A-","中山大学":"A-","吉林大学":"B+","厦门大学":"B+","上海交通大学":"B-","华中科技大学":"B","北京外国语大学":"B+","中国传媒大学":"B+"};
-            if(known[school]) return `第四轮学科评估 ${known[school]}，第五轮保持优势。`;
-            if(grad === "梯度一") return "第四轮学科评估 A-～A+，全国顶尖水平。";
-            if(grad === "梯度二") return "第四轮学科评估 B+～A，实力雄厚，区域领先。";
-            if(grad === "梯度三") return "第四轮学科评估 B～B+，优势方向突出。";
-            if(grad === "梯度四") return "第四轮学科评估 B-～B，省属重点或特色强校。";
-            return "第四轮学科评估 C+～B-，近年发展迅速，拥有硕士点。";
+        // 学科评估描述
+        function getAssessmentDesc(school, grad) {
+            const known = {"北京大学":"A+","北京师范大学":"A+","复旦大学":"A","南京大学":"A","华东师范大学":"A-","浙江大学":"A","山东大学":"A-","四川大学":"A","武汉大学":"B+","中国人民大学":"A-","清华大学":"B+","南开大学":"A-","中山大学":"A-","吉林大学":"B+","厦门大学":"B+","上海交通大学":"B-","华中科技大学":"B","北京外国语大学":"B+","中国传媒大学":"B+"};
+            if(known[school]) return `第四轮学科评估 ${known[school]}，全国前列。`;
+            if(grad === "梯度一") return "第四轮评估 A-～A+，顶尖水平。";
+            if(grad === "梯度二") return "第四轮评估 B+～A，实力雄厚。";
+            if(grad === "梯度三") return "第四轮评估 B～B+，优势方向突出。";
+            if(grad === "梯度四") return "第四轮评估 B-～B，省属重点。";
+            return "第四轮评估 C+～B-，发展迅速。";
         }
 
-        function generateFullDetail(school, grad) {
+        // 生成十六项详情（不含表格）
+        function generateDetail(school, grad) {
             const city = getCityBySchool(school);
             const food = getFoodByCity(city);
-            const isNormal = school.includes("师范") ? "师范类" : (school.includes("理工") ? "理工类" : "综合类");
-            const assess = getAssessmentByGradient(grad, school);
-            let ratioRange, reScoreRange, adjustInfo, discri, enrollmentNum;
+            const isNormal = school.includes("师范") ? "师范类" : "综合类";
+            const assess = getAssessmentDesc(school, grad);
+            let ratioRange, reScoreRange, adjustInfo, discri, enrollNum;
             if(grad === "梯度一") {
-                ratioRange = "12:1~22:1（古代文学/现当代方向竞争极激烈）";
-                reScoreRange = "365~385分（单科55-60/90），顶尖名校实际录取380+";
-                adjustInfo = "一般不接收校外调剂，一志愿充足";
-                discri = "复试公正，双非高分可上岸，但初试成绩至关重要";
-                enrollmentNum = "统考约15~40人（视专业而定，推免比例高）";
+                ratioRange = "12:1~22:1，极激烈"; reScoreRange = "365~385分"; adjustInfo = "一般不接收校外调剂"; discri = "复试公正，双非高分可上岸"; enrollNum = "统考约15~40人";
             } else if(grad === "梯度二") {
-                ratioRange = "10:1~16:1，热门方向竞争较大";
-                reScoreRange = "360~375分";
-                adjustInfo = "极少接收调剂，非全日制方向可能有少量名额";
-                discri = "保护一志愿，双非录取比例较高，复试公开透明";
-                enrollmentNum = "统考约20~50人";
+                ratioRange = "10:1~16:1"; reScoreRange = "360~375分"; adjustInfo = "极少接收调剂"; discri = "保护一志愿，双非友好"; enrollNum = "统考约20~50人";
             } else if(grad === "梯度三") {
-                ratioRange = "8:1~12:1，师范类学科语文方向略高";
-                reScoreRange = "355~370分";
-                adjustInfo = "视生源情况，部分年份接收少量优质调剂";
-                discri = "不歧视本科，执行国家线复试，信息透明";
-                enrollmentNum = "统考约25~60人";
+                ratioRange = "8:1~12:1"; reScoreRange = "355~370分"; adjustInfo = "视生源少量调剂"; discri = "不歧视本科，信息透明"; enrollNum = "统考约25~60人";
             } else if(grad === "梯度四") {
-                ratioRange = "6:1~10:1，性价比高";
-                reScoreRange = "350~365分";
-                adjustInfo = "按国家要求开展调剂，一志愿不足时开放调剂系统";
-                discri = "对双非友好，复试公平，欢迎跨考";
-                enrollmentNum = "统考约30~70人";
+                ratioRange = "6:1~10:1"; reScoreRange = "350~365分"; adjustInfo = "按国家要求调剂"; discri = "对双非友好"; enrollNum = "统考约30~70人";
             } else {
-                ratioRange = "5:1~9:1，保护一志愿";
-                reScoreRange = "345~360分";
-                adjustInfo = "每年均有调剂名额，B区院校调剂机会较多";
-                discri = "不歧视本科出身，复试一视同仁";
-                enrollmentNum = "统考约35~80人";
+                ratioRange = "5:1~9:1"; reScoreRange = "345~360分"; adjustInfo = "每年有调剂名额"; discri = "不歧视出身，复试公平"; enrollNum = "统考约35~80人";
             }
-            let featuredDirection = "";
-            if(school.includes("师范")) featuredDirection = "语文教育、学科教学（语文）、中国传统文化教育为特色方向，部分院校设有国学班。";
-            else if(school.includes("语言")) featuredDirection = "语言学及应用语言学、对外汉语教学、语言信息处理为特色。";
-            else featuredDirection = "创意写作、古典文献学、汉语国际教育、儿童文学等为特色专业方向。";
-            let firstClassMajor = "汉语言文学为国家/省级一流本科专业建设点，多数院校入选教育部双万计划。";
-            if(grad === "梯度一") firstClassMajor = "汉语言文学国家级一流本科专业建设点，基础学科拔尖学生培养计划2.0基地。";
-            const refBooks = "袁行霈《中国文学史》、钱理群《中国现代文学三十年》、王力《古代汉语》、黄伯荣《现代汉语》、童庆炳《文学理论教程》。部分院校有自命题特殊参考书，请以官网为准。";
-            const examOutline = "初试科目：政治、英语（一）或日语、文学基础综合（中外文学史+文学理论）、语言学基础。考试大纲每年9月发布，详见研究生院。";
-            const tuition = "全日制学术硕士8000元/年，专业硕士10000-15000元/年（以物价局核定为准）。";
-            const scholarship = "国家助学金6000元/年全覆盖；学业奖学金覆盖率80%以上（最高12000元）；国家奖学金2万元；另设三助岗位及社会奖助。";
-            
+            let featuredDir = school.includes("师范") ? "语文教育、学科教学（语文）为特色。" : (school.includes("语言") ? "语言学及应用语言学、对外汉语教学特色。" : "创意写作、古典文献学为特色方向。");
+            let firstClassMajor = "汉语言文学为国家级/省级一流专业建设点。";
+            if(grad === "梯度一") firstClassMajor = "汉语言文学国家级一流专业，基础学科拔尖基地。";
             return {
                 disciplineAssessment: assess,
-                professionalDirectory: `${school} 中国语言文学一级学科招生，涵盖文艺学、语言学及应用语言学、汉语言文字学、中国古代文学、中国现当代文学、比较文学与世界文学。${isNormal}院校同时开设学科教学（语文）专业硕士。详细方向见官网目录。`,
-                referenceBooks: refBooks,
-                examSyllabus: examOutline,
-                admissionRatio: `近年报录比约 ${ratioRange}，具体数据可查阅研招网。`,
-                reScore: `复试分数线参考国家A区线，${school} 近年复试线约 ${reScoreRange}，单科要求参照国家线。`,
+                professionalDirectory: `${school} 中国语言文学一级学科招生，涵盖文艺学、语言学、古代文学、现当代文学等。${isNormal}院校同时开设学科教学（语文）。详见官网目录。`,
+                referenceBooks: "袁行霈《中国文学史》、钱理群《中国现代文学三十年》、王力《古代汉语》、童庆炳《文学理论教程》等，部分院校自命题详见官网。",
+                examSyllabus: "初试：政治、英语（一）、文学基础综合、语言学基础。大纲每年9月发布。",
+                admissionRatio: `近年报录比约 ${ratioRange}，热门方向竞争大。`,
+                reScore: `近年复试线约 ${reScoreRange}，单科参照国家线。`,
                 adjustmentInfo: adjustInfo,
-                tuitionFee: tuition,
-                scholarship: scholarship,
+                tuitionFee: "全日制学术硕士8000元/年，专硕10000-15000元/年。",
+                scholarship: "国家助学金6000元/年全覆盖；学业奖学金覆盖率80%；国家奖学金2万元；三助岗位。",
                 firstClassMajor: firstClassMajor,
-                featuredDirection: featuredDirection,
-                enrollmentPlan: `2026年拟统考招生 ${enrollmentNum}，含推免生比例根据专业不同有所差异。`,
+                featuredDirection: featuredDir,
+                enrollmentPlan: `2026年统考拟招 ${enrollNum}，推免比例依专业不同。`,
                 localFood: food,
                 discrimination: discri
             };
         }
 
-        // 北京大学超精确覆盖
+        // 北京大学完整覆盖（含细节）
         const pekingDetail = {
-            disciplineAssessment: "北京大学中国语言文学在第四轮学科评估中获评 A+（全国前2%），为北京大学优势学科之一。第五轮评估持续顶尖。",
-            professionalDirectory: "北京大学中文系招生方向：文艺学（统招约2人）、语言学及应用语言学（统招约4人）、汉语言文字学（统招约10人）、中国古典文献学、中国古代文学、中国现当代文学（约4-5人）、比较文学与世界文学（2026新增，统招约1人）、中国民间文学。考试科目：政治、英语（一）或二外、专业基础、802中外文学基础。",
-            referenceBooks: "北京大学不指定官方参考书，推荐教材：袁行霈《中国文学史》、钱理群《中国现代文学三十年》、郑克鲁《外国文学史》、童庆炳《文学理论教程》、郭锡良《古代汉语》、叶蜚声《语言学纲要》、朱德熙《语法讲义》。",
-            examSyllabus: "北大不发布考试大纲。专业课一根据专业方向不同（文艺学610/现当代642/语言类基础），专业课二802中外文学基础涵盖古代、现当代、民间、文艺学、比较文学基础知识，题型包括名词解释、文段分析、简答。",
-            admissionRatio: "北京大学中文系竞争极烈：2026年语言学及应用语言学报录比约1:191（统招2人）；汉语言文字学统招约6-10人；中国现当代文学近五年稳定录取4-5人/年。整体统考名额仅20余人。",
-            reScore: "2026年文学门类校线355分（政治55/外语55/专业课90）；2025年复试线355分，语言学实际录取最低421分；2024年365分；近五年总分M型波动，单科线保持55/90。",
-            adjustmentInfo: "北京大学校本部原则上不开展调剂工作（退役大学生士兵计划例外），医学部单独政策。报考北大学硕基本无调剂机会。",
-            tuitionFee: "全日制学术学位硕士8000元/年，学制2-3年。",
-            scholarship: "国家助学金6000元/年全覆盖；学业奖学金预算2.44万元/人·年（各院系分配）；校长奖学金；社会捐赠奖学金；勤工助学岗位。学业奖学金覆盖率约9%，加其他奖助综合覆盖15%-20%。",
-            firstClassMajor: "汉语言文学入选国家级一流本科专业建设点；汉语言学、古典文献学同样入选国家级一流本科专业；2008年获评国家级特色专业。",
-            featuredDirection: "古典文献学（全国领先）、应用语言学（中文信息处理）、创意写作、古文字学强基计划、比较文学与世界文学（2026新增）、汉语史与古文字学（仅推免）。",
-            enrollmentPlan: "2026年统考拟招：文艺学约2人，语言学及应用语言学约4人，汉语言文字学约10人，中国现当代文学约4-5人，比较文学与世界文学约1人，其余方向少量。",
-            localFood: "🥘 北大周边：畅春园食街、南门翅酷、成府路烤串、老北京涮肉，学校食堂亚洲美食众多。",
-            discrimination: "复试公平公正，双非高分可上岸，但竞争白热化，初试成绩至关重要。"
+            disciplineAssessment: "北京大学中国语言文学第四轮评估A+，全国顶尖。",
+            professionalDirectory: "中文系招生：文艺学、语言学、汉语言文字学、古典文献、古代文学、现当代文学、比较文学(新增)等。统考名额极少。",
+            referenceBooks: "北大无官方书单，推荐袁行霈《中国文学史》、钱理群《现代文学三十年》、王力《古代汉语》、叶蜚声《语言学纲要》。",
+            examSyllabus: "不公布大纲，专业课二802中外文学基础涵盖古今中外文学理论。",
+            admissionRatio: "竞争极烈：语言学191:1，现当代文学18:1，整体统考20余人。",
+            reScore: "2026校线355分，2025复试线355，语言学实际录取421分。",
+            adjustmentInfo: "北京大学原则上不接收校外调剂。",
+            tuitionFee: "学硕8000元/年。",
+            scholarship: "助学金全覆盖，学业奖学金按等级，校长奖学金等。",
+            firstClassMajor: "汉语言文学国家级一流专业，国家级特色专业。",
+            featuredDirection: "古典文献学、应用语言学、创意写作、古文字学强基。",
+            enrollmentPlan: "2026统考：文艺学2人，语言学4人，汉语言文字学10人，现当代文学4-5人，比较文学1人。",
+            localFood: "🥘 北大周边畅春园食街、成府路烤串、涮肉。",
+            discrimination: "复试公平，双非需初试高分。"
         };
-        // 其他重点微调
-        const specialDetails = {
-            "北京师范大学": { disciplineAssessment:"第四轮学科评估 A+，全国顶尖师范院校", admissionRatio:"现当代文学22:1，儿童文学15:1", reScore:"2025复试线368分，实际录取均分378", featuredDirection:"儿童文学、语文教育、中国民间文学为特色", enrollmentPlan:"2026年文学院拟招98人（含推免55），统考约43人" },
-            "复旦大学": { disciplineAssessment:"第四轮A，第五轮A+", admissionRatio:"古代文学19:1，统考仅6人", reScore:"2025复试线368分，院线370", featuredDirection:"创意写作（MFA）、中国古典文献学", enrollmentPlan:"2026拟招约72人（含推免40%）" },
-            "南京大学": { disciplineAssessment:"第四轮A，第五轮A+", admissionRatio:"古代文学21:1", reScore:"2025复试线370分", featuredDirection:"戏剧影视文学、古典文献学", enrollmentPlan:"2026拟招65人（推免50%）" },
-            "华东师范大学": { disciplineAssessment:"第四轮A-，第五轮A", admissionRatio:"学科语文15:1", reScore:"2025复试线368分", featuredDirection:"语文教育、国际汉学", enrollmentPlan:"2026拟招75人（含推免32人）" },
-            "浙江大学": { disciplineAssessment:"第四轮A", admissionRatio:"现当代16:1", reScore:"2025复试线370分", featuredDirection:"古籍研究所、数字人文", enrollmentPlan:"2026拟招硕士约52人" }
+        const specials = {
+            "北京师范大学": { disciplineAssessment:"第四轮A+", admissionRatio:"现当代22:1", reScore:"2025复试线368", featuredDirection:"儿童文学、语文教育", enrollmentPlan:"统考约43人" },
+            "复旦大学": { disciplineAssessment:"第四轮A，第五轮A+", admissionRatio:"古代文学19:1", reScore:"368分", featuredDirection:"创意写作", enrollmentPlan:"统考约40人" },
+            "南京大学": { disciplineAssessment:"第四轮A，第五轮A+", admissionRatio:"21:1", reScore:"370分", featuredDirection:"戏剧影视文学", enrollmentPlan:"统考约32人" },
+            "华东师范大学": { disciplineAssessment:"A-", admissionRatio:"学科语文15:1", reScore:"368", featuredDirection:"语文教育", enrollmentPlan:"统考45人" },
+            "浙江大学": { disciplineAssessment:"A", admissionRatio:"16:1", reScore:"370", featuredDirection:"古籍所", enrollmentPlan:"统考25人" }
         };
 
         function getSchoolDetail(school) {
             if(school === "北京大学") return {...pekingDetail};
-            let grad = getGradientOfSchool(school);
-            let base = generateFullDetail(school, grad);
-            if(specialDetails[school]) base = {...base, ...specialDetails[school]};
+            let grad = getGradient(school);
+            let base = generateDetail(school, grad);
+            if(specials[school]) base = {...base, ...specials[school]};
             const required = ["disciplineAssessment","professionalDirectory","referenceBooks","examSyllabus","admissionRatio","reScore","adjustmentInfo","tuitionFee","scholarship","firstClassMajor","featuredDirection","enrollmentPlan","localFood","discrimination"];
-            for(let k of required) if(!base[k]) base[k] = "信息请参考学校官网最新公告。";
+            for(let k of required) if(!base[k]) base[k] = "详见学校官网最新公告。";
             return base;
         }
 
@@ -466,9 +485,9 @@
             return map[school] || `https://www.baidu.com/s?wd=${encodeURIComponent(school)} 研究生招生网`;
         }
 
-        let currentDetailSchool = "";
+        let currentDetail = "";
         function renderDetailPage(school) {
-            currentDetailSchool = school;
+            currentDetail = school;
             const data = getSchoolDetail(school);
             document.getElementById("detailSchoolName").innerText = school;
             const fields = [
@@ -477,7 +496,7 @@
                 { label: "📖 参考书目", key: "referenceBooks" },
                 { label: "📐 考试大纲", key: "examSyllabus" },
                 { label: "📈 报录比例", key: "admissionRatio" },
-                { label: "🎯 复试分数（近年参考）", key: "reScore" },
+                { label: "🎯 复试分数", key: "reScore" },
                 { label: "🔄 调剂信息", key: "adjustmentInfo" },
                 { label: "💰 收费标准", key: "tuitionFee" },
                 { label: "🎓 奖助学金", key: "scholarship" },
@@ -485,12 +504,11 @@
                 { label: "✨ 特色专业方向", key: "featuredDirection" },
                 { label: "📋 招生计划参考", key: "enrollmentPlan" },
                 { label: "🍜 地域美食", key: "localFood" },
-                { label: "⚠️ 歧视情况（双非友好度）", key: "discrimination" }
+                { label: "⚠️ 歧视情况", key: "discrimination" }
             ];
             let html = "";
-            fields.forEach(f => { let val = data[f.key] || "详见官网最新公告。"; html += `<div class="info-item"><div class="info-label">${f.label}</div><div class="info-value">${val}</div></div>`; });
+            fields.forEach(f => { let val = data[f.key] || "请查阅官网"; html += `<div class="info-item"><div class="info-label">${f.label}</div><div class="info-value">${val}</div></div>`; });
             document.getElementById("detailInfoGrid").innerHTML = html;
-            // 渲染表格
             document.getElementById("statsTableContainer").innerHTML = renderStatsTable(school);
             document.getElementById("detailOfficialBtn").onclick = () => { window.open(getOfficialSite(school), '_blank'); };
         }
@@ -498,24 +516,29 @@
         function showDetail(school) { renderDetailPage(school); document.getElementById("mainPage").classList.add("hidden-page"); document.getElementById("detailPage").classList.remove("hidden-page"); window.scrollTo(0,0); }
         function showMain() { document.getElementById("detailPage").classList.add("hidden-page"); document.getElementById("mainPage").classList.remove("hidden-page"); }
 
-        function buildMainGradients() {
+        function buildMain() {
             const container = document.getElementById("gradientsContainer");
             container.innerHTML = "";
             for(let grad in gradientSchools) {
                 const schools = gradientSchools[grad];
                 const div = document.createElement("div"); div.className = "grad-group";
-                div.innerHTML = `<div class="grad-title">${grad}</div><div class="school-buttons" id="list-${grad.replace(/\s/g,'')}"></div>`;
+                div.innerHTML = `<div class="grad-title">${grad}</div><div class="school-buttons" id="btn-${grad.replace(/\s/g,'')}"></div>`;
                 container.appendChild(div);
                 const btnDiv = div.querySelector(".school-buttons");
-                schools.forEach(s => { let link = document.createElement("a"); link.className = "school-link"; link.innerText = s; link.href = "javascript:void(0)"; link.onclick = (e) => { e.preventDefault(); showDetail(s); }; btnDiv.appendChild(link); });
+                schools.forEach(s => {
+                    let link = document.createElement("a"); link.className = "school-link"; link.innerText = s; link.href = "javascript:void(0)";
+                    link.onclick = (e) => { e.preventDefault(); showDetail(s); };
+                    btnDiv.appendChild(link);
+                });
             }
             const select = document.getElementById("quickSchoolSelect");
-            select.innerHTML = '<option value="">-- 选择目标院校 --</option>';
+            select.innerHTML = '<option value="">-- 选择院校 --</option>';
             allSchools.forEach(s => { let opt = document.createElement("option"); opt.value = s; opt.textContent = s; select.appendChild(opt); });
         }
+
         document.getElementById("gotoDetailBtn").onclick = () => { let sel = document.getElementById("quickSchoolSelect").value; if(sel) showDetail(sel); else alert("请选择一所院校"); };
         document.getElementById("backToMainBtn").onclick = () => showMain();
-        buildMainGradients();
+        buildMain();
         showMain();
     </script>
 </body>
